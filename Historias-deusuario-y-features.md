@@ -7,7 +7,7 @@
 
 4. Yo, como desarrollador, quiero contar con memoria remota, para que varias instancias de la biblioteca puedan ser utilizadas a la vez desde diferentes computadoras y en diferentes proyectos, pero conectadas a un mismo servidor. **(UNDER CONSTRUCTION)**
 
-5. Yo, como desarrollador, quiero poder establecer y definir un listado de servidores, para .. 
+5. Yo, como desarrollador, quiero poder establecer y definir un listado de servidores, para .. **(UNDER CONSTRUCTION)**
 6. Yo, como desarrollador, quiero que al iniciar la extensión se cree una copia de la biblioteca dinámica en mi proyecto, para así poder importarla en mi main y hacer un mejor uso de la memoria.
 7. Yo, como desarrollador, quiero contar con un heap visualizer del garbage collector, para poder visualizar el manejo de la memoria.
 8. Yo, como desarrollador, quiero que el servidor autentique a sus clientes utilizando una contraseña verificada por hash, para que sólo aquellos con las credenciales apropiadas tengan acceso.
@@ -17,3 +17,16 @@
 
 
 ## Features
+### Uso de punteros y manejo de memoria
+1, 2, 3, 7, 10
+
+### Servidores y memoria remota
+3, 4, 5, 8, 9
+
+### Extensión
+6, 9
+
+### Muestra de datos
+5, 7
+
+###
