@@ -6,6 +6,8 @@
 
   - [Descripción del problema](Descripción-del-problema).
 
+  - [Historias de usuario y features]
+
   - [Diagrama de clases](Diagrama-de-clases).
 
   - [Estructuras de datos desarrolladas](Estructuras-de-datos-desarrolladas).
