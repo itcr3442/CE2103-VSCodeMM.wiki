@@ -12,7 +12,7 @@
 7. Yo, como desarrollador, quiero contar con un heap visualizer del garbage collector, para poder visualizar el manejo de la memoria.
 8. Yo, como desarrollador, quiero que el servidor autentique a sus clientes utilizando una contraseña verificada por hash, para que sólo aquellos con las credenciales apropiadas tengan acceso.
 9. Yo, como desarrollador, quiero una extensión en VSCode que permita el manejo de memoria, para facilitar el manejo de la misma.
-10. Yo, como desarrollador, quiero una biblioteca dinámica, que maneje la memoria y aplique algoritmos, para ..
+10. Yo, como desarrollador, quiero una biblioteca dinámica, que maneje la memoria y aplique algoritmos, para .. **(UNDER CONSTRUCTION)**
 11. Yo, como desarrollador, quiero contar con sobrecarga, para .. **(UNDER CONSTRUCTION)**
 
 
