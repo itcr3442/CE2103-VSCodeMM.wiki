@@ -28,5 +28,3 @@
 
 ### Muestra de datos
 5, 7
-
-###
