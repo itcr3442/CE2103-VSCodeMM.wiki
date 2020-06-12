@@ -3,7 +3,7 @@
 
 2. Yo, como desarrollador, quiero que la biblioteca disponga de un recolector de basura automático, para así evitar memory leaks y no tener que liberar memoria a mano.
 
-3. Yo, como desarrollador, quiero una extensión de VSCode que sirva de interfaz para la biblioteca, para depurar las aplicaciones que la usan e integrarla con herramientas existentes.
+3. Yo, como desarrollador, quiero una extensión de VSCode cuya interfaz exponga las funcionalidades de la biblioteca, para integrar la biblioteca con herramientas existentes.
 
 4. Yo, como desarrollador, quiero tener un servidor que cuente con su propio recolector de basura, tal que la biblioteca pueda interactuar con el servidor para guardar objetos en éste, para así utilizar desde mi equipo usual los recursos de sistemas con más memoria.
 
