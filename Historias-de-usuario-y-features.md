@@ -34,7 +34,7 @@
 4, 5, 6, 9, 12
 
 ### Extensión de VSCode
-6, 8, 10
+3, 6, 8, 10
 
 ### Visualización y depuración
 6, 8
