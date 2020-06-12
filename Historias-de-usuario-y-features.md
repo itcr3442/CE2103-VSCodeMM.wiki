@@ -33,7 +33,7 @@
 ### Servidores y memoria remota
 4, 5, 6, 9, 12
 
-### Integración con VSCode
+### Extensión de VSCode
 6, 8, 10
 
 ### Visualización y depuración
