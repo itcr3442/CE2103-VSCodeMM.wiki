@@ -7,24 +7,30 @@
 
 4. Yo, como desarrollador, quiero que el servidor soporte múltiples clientes, tal que varias instancias de la biblioteca en distintos proyectos puedan utilizarlo a la vez desde múltiples sistemas, para compartir los recursos del servidor.
 
-5. Yo, como desarrollador, quiero poder establecer y definir un listado de servidores, para .. **(UNDER CONSTRUCTION)**
-6. Yo, como desarrollador, quiero que al iniciar la extensión se cree una copia de la biblioteca dinámica en mi proyecto, para así poder importarla en mi main y hacer un mejor uso de la memoria.
+5. Yo, como desarrollador, quiero poder establecer y definir un listado persistente de servidores en la interfaz de la extensión, tal que al seleccionar uno se pueda utilizar éste con la biblioteca en u proyecto, para organizar múltiples entornos de desarrollo y sistemas remotos de prueba.
+
+6. Yo, como desarrollador, quiero que al activar la extensión se cree una copia de la biblioteca dinámica en mi proyecto y se importe en el mismo, para facilitar la integración con proyectos nuevos y existentes.
+
 7. Yo, como desarrollador, quiero contar con un heap visualizer del garbage collector, para poder visualizar el manejo de la memoria.
+
 8. Yo, como desarrollador, quiero que el servidor autentique a sus clientes utilizando una contraseña verificada por hash, para que sólo aquellos con las credenciales apropiadas tengan acceso.
+
 9. Yo, como desarrollador, quiero una extensión en VSCode que permita el manejo de memoria, para facilitar el manejo de la misma.
+
 10. Yo, como desarrollador, quiero una biblioteca dinámica, que maneje la memoria y aplique algoritmos, para .. **(UNDER CONSTRUCTION)**
+
 11. Yo, como desarrollador, quiero contar con sobrecarga, para .. **(UNDER CONSTRUCTION)**
 
 
 ## Features
-### Uso de punteros y manejo de memoria
+### Biblioteca y manejo de memoria
 1, 2, 3, 7, 10
 
 ### Servidores y memoria remota
-3, 4, 5, 8, 9
+3, 4, 5, 8
 
-### Extensión
+### Integración con VSCode
 6, 9
 
-### Muestra de datos
+### Visualización y depuración
 5, 7
