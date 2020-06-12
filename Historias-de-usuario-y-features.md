@@ -9,7 +9,7 @@
 
 5. Yo, como desarrollador, quiero que el servidor soporte múltiples clientes, tal que varias instancias de la biblioteca en distintos proyectos puedan utilizarlo a la vez desde múltiples sistemas, para compartir los recursos del servidor.
 
-6. Yo, como desarrollador, quiero poder establecer y definir un listado persistente de servidores en la interfaz de la extensión, tal que al seleccionar uno se pueda utilizar éste con la biblioteca en u proyecto, para organizar múltiples entornos de desarrollo y sistemas remotos de prueba.
+6. Yo, como desarrollador, quiero poder establecer y definir un listado persistente de servidores en la interfaz de la extensión, tal que al seleccionar uno se pueda utilizar éste con la biblioteca en mi proyecto, para organizar múltiples entornos de desarrollo y de prueba.
 
 7. Yo, como desarrollador, quiero que la biblioteca sea dinámica, para poder actualizarla y cambiarla hasta cierto grado sin recompilar mis proyectos.
 
