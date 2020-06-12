@@ -6,7 +6,7 @@
 
   - [Descripción del problema](Descripción-del-problema).
 
-  - [Historias de usuario y features](Historias-deusuario-y-features).
+  - [Historias de usuario y features](Historias-de-usuario-y-features).
 
   - [Diagrama de clases](Diagrama-de-clases).
 
