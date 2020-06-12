@@ -1,11 +1,11 @@
 ## Historias de usuario
-1. Yo, como desarrollador, quiero disponer de una plantilla VSPtr<T>, para facilitar el uso de punteros en C++.
+1. Yo, como desarrollador, quiero disponer de una biblioteca que provea una plantila VSPtr<T>, semejante a las referencias de Java, para facilitar el manejo de memoria en C++.
 
-2. Yo, como desarrollador, quiero que el software cuente con un Garbage Collector, para así evitar memory leaks.
+2. Yo, como desarrollador, quiero que la biblioteca disponga de un recolector de basura automático, para así evitar memory leaks y no tener que liberar memoria a mano.
 
-3. Yo, como desarrollador, quiero poder conectarme a un servidor remoto, para que pueda guardar mis punteros en el heap del mismo.
+3. Yo, como desarrollador, quiero tener un servidor que cuente con su propio recolector de basura, con el cual la biblioteca pueda interactuar para guardar objetos en éste en vez de localmente, para así utilizar desde mi equipo usual los recursos de sistemas con más memoria.
 
-4. Yo, como desarrollador, quiero contar con memoria remota, para que varias instancias de la biblioteca puedan ser utilizadas a la vez desde diferentes computadoras y en diferentes proyectos, pero conectadas a un mismo servidor. **(UNDER CONSTRUCTION)**
+4. Yo, como desarrollador, quiero que el servidor soporte múltiples clientes, tal que varias instancias de la biblioteca en distintos proyectos puedan utilizarlo a la vez desde múltiples sistemas, para compartir los recursos del servidor.
 
 5. Yo, como desarrollador, quiero poder establecer y definir un listado de servidores, para .. **(UNDER CONSTRUCTION)**
 6. Yo, como desarrollador, quiero que al iniciar la extensión se cree una copia de la biblioteca dinámica en mi proyecto, para así poder importarla en mi main y hacer un mejor uso de la memoria.
