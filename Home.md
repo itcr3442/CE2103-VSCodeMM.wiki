@@ -2,11 +2,11 @@
 
 [Documentación interna](http://itcr3442.github.io/CE2103-VSCodeMM).
 
+[Planificación y administración en Jira](https://3442.atlassian.net/jira/software/projects/MM/boards/1).
+
 Índice de documentación externa:
 
   - [Descripción del problema](Descripción-del-problema).
-
-  - [Historias de usuario y features](Historias-de-usuario-y-features).
 
   - [Diagrama de clases](Diagrama-de-clases).
 
