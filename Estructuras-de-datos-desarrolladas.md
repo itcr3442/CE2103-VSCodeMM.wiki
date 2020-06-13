@@ -1,47 +1,50 @@
-## Grafos ##
+## Hash tables ##
 
-Se utilizan grafos basados en listas enlazadas (descritas abajo) como principal
-elemento de la implementación de la solución.
+Se utilizan tablas hash como mapas llave-valor. La función de hash elegida es
+[murmur3](https://www.sderosiaux.com/articles/2017/08/26/the-murmur3-hash-function--hashtables-bloom-filters-hyperloglog/),
+por sus ampliamente reconocidas características, aptas a la búsqueda indexada.
 
-  - **Dónde**: Toda la solución.
+  - **Dónde**: Se les da varios usos a lo largo del proyecto. Se utilizan en el
+	recolector de basura para relacionar rápidamente IDs con cuentas de
+	referencias y sus reservaciones de memoria. El servidor los utiliza para
+	mantener una relación entre _file descriptors_ abiertos y objetos de
+	sesión, lo cual se utiliza para soportar múltiples clientes simultáneos.
+	También se utilizan para mantener cuenta de la longitud y dirección base de
+	cada ID asignado a un cliente, así como, por lo mismo, impedir que un
+	cliente accede a IDs que no le han sido asignados.
 
-  - **Cómo, para qué**: La justificación es que la especificación del trabajo solicita explícitamente
-    el uso de grafos. Además, son la estructura más naturalmente adaptada al problema en cuestión.
-    Los grafos implementados constan de un conjunto de vértices y aristas. Los vértices pueden
-    contener datos arbitrarios elegidos por el usuario. Las aristas relacionan vértices, y no pueden
-    duplicarse. Las aristas tienen un peso que es un número entero no negativo.
+  - **Cómo, para qué**: Se utiliza un cálculo de relación entre cantidad de
+	_buckets_ y cantidad de elementos almacenados en la tabla como una
+	estimación de la frecuencia de colisiones, para así incrementar el tamaño
+	de la tabla y realizar rehashing al traspasar cierto límite. El tamaño de
+	la tabla se incrementa en potencias de dos. El uso de hash tables otorga
+	fácil escalabilidad sin pérdida de rendimiento a operaciones críticas y
+	frecuentes dentro de la biblioteca, la mayoría de las cuales consideran el
+	conjunto de objetos administrados por el recolector de basura.
 
 
 ## Árboles AVL
 
-Se implementan árboles AVL como mapas llave-valor.
+Se involucran árboles AVL, tratados como mapas llave-valor.
 
-  - **Dónde**: Los mapas de IDs (clase IDMap en la solución) es la principal
-    aplicación de árboles AVL, donde se utilizan para implementar estos mismos.
+  - **Dónde**: Plantilla `ce2103::avl_tree<K, V>`. Se aplican como _buckets_ en
+    las hash tables mencionadas anteriormente.
 
   - **Cómo, para qué**: Se implementan como una modificación de árboles binarios
     de búsqueda, agregando condición de balanceo y respectivas operaciones tras
-    añadir y eliminar. La razón por la que se utilizan es maximizar la eficiencia
-    en operaciones relacionadas a la manipulación de identificadores numéricos.
+    añadir y eliminar. La razón por la que se utilizan como _buckets_ en vez de
+	listas enlazadas es la de amortiguar la penalización en los peores casos con
+	muchas colisiones.
 
 
 ## Lista enlazada simple, doblemente terminada
 
 Se implementaron listas enlazadas simples con doble terminación (tanto al
-principio como al final de la lista). Se hace uso de estas listas en varios
-contextos dentro de la implementación:
+principio como al final de la lista).
 
-  - **Dónde**: Las listas de adyacencia con que se implementan los grafos
-    nacen a partir de listas enlazadas.
+  - **Dónde**: Se les otorga un uso menor durante la búsqueda de leaks al
+	terminar una sesión del lado del servidor.
 
-    **Cómo, para qué**: La definición de una lista de adyacencia requiere
-    de listas enlazadas. Así, un grafo se presenta como una lista enlazada
-    de vértices, cada uno de los cuales tiene una lista enlazada de aristas,
-    que en este caso se entienden como referencias a otros vértices.
-
-  - **Dónde**: Algoritmo de Dijkstra.
-
-    **Cómo, para qué**: El algoritmo de Dijkstra requiere mantener cuenta
-    de cuáles nodos han sido visitados y cuáles no. Se utiliza una lista
-    enlazada para esto. Al mismo tiempo, cumple el propósito de hallar en
-    cada iteración el nodo con la menor distancia mínima actual.
+	**Cómo, para qué**: Se tratan como secuencias sin mayor apreciación por
+	características y desventajas. Se utilizan para no recurrir a
+	`std::vector`.
